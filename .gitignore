@@ -1,0 +1,29 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Models and large binaries
+ov_models/
+
+# Output subtitles
+*.srt
+
+# Virtual environments
+venv/
+env/
+.venv/
+*_env/
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
